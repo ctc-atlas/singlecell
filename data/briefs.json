@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-04T13:43:39.406864+08:00",
-  "statusMessage": "2026-12-04检索；正常窗口2026-12-01至12-04；补检2026-10-26至12-04未闭合；新增1修订0累计670；最新收录论文发布日期2026-11-27；本次检索不完整。",
+  "updatedAt": "2026-12-05T09:20:06.295993+08:00",
+  "statusMessage": "2026-12-05检索；窗口2026-12-02至12-05；补检2026-10-26至12-05未闭合；新增1修订0累计671；最新收录论文发布日期2026-12-02；本次检索不完整。",
   "sync": {
-    "state": "success",
+    "state": "pending",
     "updatedAt": "2026-12-04T05:44:01.584932+00:00",
     "commit": "a99b0c09eb0571c294d22d9b910bdf983a4f6cfb",
     "url": "https://ctc-atlas.github.io/singlecell/",
@@ -41,6 +41,29 @@
     }
   ],
   "items": [
+    {
+      "id": "doi:10.1093/bioinformatics/btag906",
+      "title": "DOST: Distance-preserving optimization for spatial transcriptomics.",
+      "link": "https://doi.org/10.1093/bioinformatics/btag906",
+      "source": "Bioinformatics",
+      "date": "2026-12-02",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "空间与时空组学",
+        "测序与方法学"
+      ],
+      "summary": "DOST通过距离保持优化，将空间转录组测量点聚类为空间域，并用可解释损失共同建模表达相似性与空间组织。作者与八种空间聚类方法比较，报告相当或更高的准确性及实用运行时间，并公开R包、复现实验脚本和结果存档。摘要未给出评测组织、样本规模、具体指标或运行时间，结论限于作者所评估设置，不能据此推断跨组织泛化或量化性能优势。",
+      "details": {
+        "methods": "摘要中文翻译：\n研究动机：空间转录组技术能够在保留空间背景的同时测量转录组范围的基因表达，但现有空间域识别计算方法常依赖计算代价高昂的贝叶斯推断，或可解释性有限的深度学习模型。因此，需要高效、可解释的方法，准确划分复杂生物组织中的空间域。\n结果：我们提出DOST，一种基于距离保持优化的方法，将空间转录组测量点聚类为空间域；其采用可解释的损失函数，同时建模基因表达相似性和空间组织。与八种近期空间转录组聚类方法（BASS、ADEPT、GraphST、stCluster、STAGATE、SpaGCN、BANKSY和DR.SC）相比，DOST达到相当或更高的聚类准确性，同时具有实用的运行时间。\n可用性与实现：DOST的R包及复现本文计算实验的R脚本可从https://github.com/misratasci/DOST 和Zenodo档案https://doi.org/10.5281/zenodo.23477260 获取。实验结果存放于https://doi.org/10.5281/zenodo.23486290 。\n补充信息：补充数据见Bioinformatics在线版本。\n\n研究解读：\n解读依据摘要，未核查全文。研究针对空间域识别的计算成本与解释性问题，输入为空间测量点的基因表达及空间组织信息，输出为空间域聚类。核心设计是通过可解释损失联合表达相似性与空间组织，并保持距离关系；摘要未给出损失公式或优化细节。\n这是一种聚类优化方法，摘要未报告预训练或微调。评测组织、样本数、测量点数、数据切分与准确性指标均未报告，不能据此判断跨组织泛化。",
+        "findings": "作者与BASS、ADEPT、GraphST、stCluster、STAGATE、SpaGCN、BANKSY及DR.SC比较，报告相当或更高的聚类准确性与实用运行时间；摘要没有数值或逐数据集结果，不能量化优势。代码及结果存档地址为摘要公开声明，本轮未独立核验仓库内容。",
+        "limitations": "仅核验Europe PMC原始完整记录及摘要，未核查全文。摘要未报告数据规模、具体指标、运行硬件或时间，尚不足以评估稳健性与扩展性。空间域聚类不等同细胞类型判定或调控因果验证，此为简报分析。",
+        "abstractTranslation": "研究动机：空间转录组技术能够在保留空间背景的同时测量转录组范围的基因表达，但现有空间域识别计算方法常依赖计算代价高昂的贝叶斯推断，或可解释性有限的深度学习模型。因此，需要高效、可解释的方法，准确划分复杂生物组织中的空间域。\n结果：我们提出DOST，一种基于距离保持优化的方法，将空间转录组测量点聚类为空间域；其采用可解释的损失函数，同时建模基因表达相似性和空间组织。与八种近期空间转录组聚类方法（BASS、ADEPT、GraphST、stCluster、STAGATE、SpaGCN、BANKSY和DR.SC）相比，DOST达到相当或更高的聚类准确性，同时具有实用的运行时间。\n可用性与实现：DOST的R包及复现本文计算实验的R脚本可从https://github.com/misratasci/DOST 和Zenodo档案https://doi.org/10.5281/zenodo.23477260 获取。实验结果存放于https://doi.org/10.5281/zenodo.23486290 。\n补充信息：补充数据见Bioinformatics在线版本。"
+      },
+      "relevance": "可作为空间基础模型表征的空间域聚类比较方法；需全文确认数据与指标后再设计公平比较。",
+      "followUp": "核查全文评测数据、损失定义及运行成本；核验代码存档。",
+      "priority": 2
+    },
     {
       "id": "doi:10.64898/2026.11.24.768376",
       "title": "Do single-cell foundation models need 512 dimensions for one number?",
