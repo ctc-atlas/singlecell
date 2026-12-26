@@ -2,11 +2,11 @@
   "updatedAt": "2026-12-26T13:19:56.812425+08:00",
   "statusMessage": "2026-12-26检索；常规窗口2026-12-23至26，历史补检10-30至31；新增21修订0累计740；最新收录论文/版本日期2026-12-24（首次发表与版本日期逐条区分）；本次检索不完整。",
   "sync": {
-    "state": "pending",
-    "updatedAt": "2026-12-26T13:19:56.812425+08:00",
-    "commit": "",
+    "state": "success",
+    "updatedAt": "2026-12-26T13:20:38.836540+08:00",
+    "commit": "ec3efb728e3a6a193c164ec79b6d132bb9f0fdac",
     "url": "https://ctc-atlas.github.io/singlecell/",
-    "message": "本次内容尚未推送，不能据此视为同步成功。"
+    "message": "文献内容ec3efb728e3a6a193c164ec79b6d132bb9f0fdac已推送origin main；新增21修订0累计740；检索incomplete（历史覆盖与候选审查未闭合）；本状态随元数据刷新提交发布，公开部署未核验。"
   },
   "categories": [
     {
