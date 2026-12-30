@@ -2,11 +2,11 @@
   "updatedAt": "2026-12-30T09:17:08.115140+08:00",
   "statusMessage": "检索时间2026-12-30T09:17:08.115140+08:00；本轮实际常规窗口2026-12-26至30（脚本保留更宽重叠），独立源12-28至30；历史补检11-05至06。新增16、修订0、累计818；今日两轮合计新增34。最新收录论文/版本发布日期2026-12-28。本次检索不完整：bioRxiv/medRxiv整窗失败、历史及候选审查未闭合。",
   "sync": {
-    "state": "pending",
-    "updatedAt": "2026-12-30T08:36:59.566428+08:00",
-    "commit": "875a95c21d82baffc19a5eed66952c0ba849a47d",
+    "state": "success",
+    "updatedAt": "2026-12-30T09:17:51.503028+08:00",
+    "commit": "f4aa7d2338a10ab02d9136b7f00346978aad7c64",
     "url": "https://ctc-atlas.github.io/singlecell/",
-    "message": "本轮新增16条及审计尚待内容提交推送；此前成功提交保留于commit字段，不能视为本轮成功。"
+    "message": "文献内容f4aa7d2338a10ab02d9136b7f00346978aad7c64已推送origin main；本轮新增16、修订0、累计818，今日合计新增34。检索incomplete：bioRxiv/medRxiv整窗失败及历史候选未闭合；EPMC两窗发现、PubMed记录与arXiv查询成功。本状态随元数据刷新发布，公开部署未核验。"
   },
   "categories": [
     {
