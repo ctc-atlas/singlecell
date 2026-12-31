@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T09:17:08.115140+08:00",
-  "statusMessage": "检索时间2026-12-30T09:17:08.115140+08:00；本轮实际常规窗口2026-12-26至30（脚本保留更宽重叠），独立源12-28至30；历史补检11-05至06。新增16、修订0、累计818；今日两轮合计新增34。最新收录论文/版本发布日期2026-12-28。本次检索不完整：bioRxiv/medRxiv整窗失败、历史及候选审查未闭合。",
+  "updatedAt": "2026-12-31T10:05:50.345028+08:00",
+  "statusMessage": "检索时间2026-12-31T10:05:50.345028+08:00；常规窗口2026-12-28至31，历史接续补检11-07至08。新增12、修订0、累计830；最新收录论文/版本发布日期2026-12-30。本次检索不完整：bioRxiv整窗三次超时，历史与候选审查未闭合。",
   "sync": {
-    "state": "success",
-    "updatedAt": "2026-12-30T09:17:51.503028+08:00",
+    "state": "pending",
+    "updatedAt": "2026-12-31T10:05:50.345028+08:00",
     "commit": "f4aa7d2338a10ab02d9136b7f00346978aad7c64",
     "url": "https://ctc-atlas.github.io/singlecell/",
-    "message": "文献内容f4aa7d2338a10ab02d9136b7f00346978aad7c64已推送origin main；本轮新增16、修订0、累计818，今日合计新增34。检索incomplete：bioRxiv/medRxiv整窗失败及历史候选未闭合；EPMC两窗发现、PubMed记录与arXiv查询成功。本状态随元数据刷新发布，公开部署未核验。"
+    "message": "本轮文献内容待推送；commit保留上一轮内容提交，不表示本轮成功。"
   },
   "categories": [
     {
@@ -54851,6 +54851,415 @@
           "title": "Disentangled generative modeling of single-cell perturbation responses across dynamic cellular states"
         }
       ]
+    },
+    {
+      "id": "10.64898/2026.12.17.774990",
+      "title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.12.17.774990v1",
+      "source": "bioRxiv",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "单细胞基础模型",
+        "多组学与调控"
+      ],
+      "summary": "FISHi-C将Hi-C接触图与DNA FISH单细胞坐标纳入统一重建框架，以多类型掩码扩散和混合专家架构处理跨模态缺失。模型在90多个细胞系的360万个基因组片段上预训练，作者报告其可辅助低深度结直肠癌Hi-C的CCAT1-MYC区域分析，并在探针脱落超过62%的小鼠皮层数据中恢复拓扑与转录关系。摘要未给出基线和定量误差，插补结果仍需独立测量验证。",
+      "details": {
+        "methods": "摘要中文翻译：跨测序与成像平台整合三维基因组数据仍面临困难。Hi-C提供全基因组接触图，但没有直接空间坐标；多重DNA荧光原位杂交（FISH）测量单细胞坐标，却存在探针脱落。尽管两者互补，目前尚无支持跨模态插补和增强的统一框架。作者提出FISHi-C，一种在来自90多个细胞系的360万个测序及成像来源基因组片段上预训练的多模态基础模型。FISHi-C将多类型掩码扩散模型与混合专家架构结合，用于插补缺失FISH观测并增强单细胞及整体Hi-C数据。在临床来源的低深度结直肠癌Hi-C数据中，该模型帮助分析CCAT1-MYC区域的染色质重组。在探针脱落率超过62%的小鼠皮层FISH数据中，FISHi-C恢复了原始数据无法检出的、与细胞类型有关的染色质拓扑和转录之间的关系。作者据此提出FISHi-C作为跨成像与测序模态整合和重建三维基因组测量的统一框架。\n\n研究解读：解读依据已核验完整摘要，未核查全文。该模型处理Hi-C接触信息与FISH坐标之间的测量互补，输出缺失观测的重建和接触数据增强结果。掩码扩散提供缺失信息的生成式恢复，混合专家用于统一处理不同数据类型；摘要未报告专家分配、扩散损失和跨模态配对方式。\n\n360万个片段来自90多个细胞系，是预训练规模而非细胞数。结直肠癌和小鼠皮层分别检验低深度接触数据及高缺失坐标数据的应用，摘要未说明训练测试是否按细胞系或基因组区域隔离。",
+        "findings": "作者报告CCAT1-MYC区域重组分析及超过62%探针脱落条件下的拓扑—转录关系恢复，但摘要未提供误差指标、基线名称和独立测量验证。可确认跨模态重建用途，尚不能量化其相对优势。",
+        "limitations": "预印本，仅核查摘要。模型插补关系不等于新增实测证据；高缺失下的结构恢复可能受预训练先验影响。未核查跨细胞系泄漏、置信度校准及临床外部泛化。",
+        "abstractTranslation": "跨测序与成像平台整合三维基因组数据仍面临困难。Hi-C提供全基因组接触图，但没有直接空间坐标；多重DNA荧光原位杂交（FISH）测量单细胞坐标，却存在探针脱落。尽管两者互补，目前尚无支持跨模态插补和增强的统一框架。作者提出FISHi-C，一种在来自90多个细胞系的360万个测序及成像来源基因组片段上预训练的多模态基础模型。FISHi-C将多类型掩码扩散模型与混合专家架构结合，用于插补缺失FISH观测并增强单细胞及整体Hi-C数据。在临床来源的低深度结直肠癌Hi-C数据中，该模型帮助分析CCAT1-MYC区域的染色质重组。在探针脱落率超过62%的小鼠皮层FISH数据中，FISHi-C恢复了原始数据无法检出的、与细胞类型有关的染色质拓扑和转录之间的关系。作者据此提出FISHi-C作为跨成像与测序模态整合和重建三维基因组测量的统一框架。"
+      },
+      "relevance": "该模型处理Hi-C接触信息与FISH坐标之间的测量互补，输出缺失观测的重建和接触数据增强结果。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 1,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.biorxiv.org/content/10.64898/2026.12.17.774990v1",
+        "originalAbstract": "Integrating 3D genomic data across sequencing and imaging platforms remains challenging. Hi-C provides genome-wide contact maps without direct spatial coordinates, whereas multiplexed DNA FISH measures single-cell coordinates but suffers from probe dropout. Despite this complementarity, no unified framework currently supports cross-modal imputation and enhancement. Here, we introduce FISHi-C, a multimodal foundation model pretrained on 3.6 million sequencing- and imaging-derived genomic fragments from over 90 cell lines. FISHi-C combines a multi-type masked diffusion model with a mixture-of-experts architecture to impute missing FISH observations and enhance single-cell and bulk Hi-C datasets. In low-depth, clinical-derived colorectal cancer Hi-C data, it facilitated analysis of chromatin reorganization across the CCAT1-MYC domain. In mouse cortical FISH data with over 62% probe dropout, FISHi-C recovered cell-type-associated relationships between chromatin topology and transcription that were undetectable in raw data. Together, FISHi-C provides a unified framework for integrating and reconstructing 3D genome measurements across imaging and sequencing modalities.",
+        "verifiedAt": "2026-12-31T10:04:35.644010+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-12-29",
+            "title": "FISHi-C: A Unified Foundation model for Cross-Modal Imputation and Enhancement through Integrated 3D Genomic Data"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.64898/2026.12.18.775199",
+      "title": "Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775199v1",
+      "source": "bioRxiv",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "空间与时空组学",
+        "多组学与调控"
+      ],
+      "summary": "HistoRange利用配准H&E图像约束各向异性扩散，并区分空间关联与有效信号范围的可辨识性，输出区间、上界或无法量化的结论。六种模拟中范围误差中位数降至0.50—0.75比特，留出验证检查区间覆盖。肺腺癌CXCL12-CXCR4案例给出53.8微米估计及152.2微米的95%上界。其价值在于对空间通信范围保留不确定性；这些仍是模型估计而非实测运输。",
+      "details": {
+        "methods": "摘要中文翻译：空间细胞间通信通常依据配体—受体表达及欧氏距离推断。然而，分泌配体在复杂组织结构中扩散，其传播方向和范围会随组织改变。此外，找到最佳拟合的空间尺度，并不意味着数据在统计上支持精确的信号范围。作者提出HistoRange，将配准的苏木精—伊红染色（H&E）组织图像用于定义组织区域，并为配体运输建立空间变化的各向异性扩散模型，同时处理这两项限制。作者据其所知，将HistoRange称为首个直接从组织图像重建各向异性运输几何的连续空间通信框架。对每个分泌配体—受体对，模型在一组候选长度尺度上传播配体源。空间关联模型先检验预测的配体暴露是否与受体表达相关，再由校准估计器判定数据支持有界范围区间、仅有上界，还是无法量化范围。运输求解器相较解析解和独立有限体积解的误差小于1%。在六种生成式模拟中，校准估计器把范围误差中位数从1.00—2.38比特降至0.50—0.75比特。留出验证中，标称95%的短距离区间覆盖率为100%，有信息上界的覆盖率为96.8%；180次关联零假设检验没有假阳性。在合成H&E实验中，当组织各向异性含有有效信息时，HistoRange准确恢复方向性运输并改善预测。应用于肺腺癌时，模型给出CXCL12-CXCR4轴有效信号范围53.8微米，95%上界为l<152.2微米。该估计对竞争配体保持稳健，并直接受益于匹配组织图像。\n\n研究解读：解读依据已核验完整摘要，未核查全文。输入是配准组织图像、配体和受体空间表达，输出空间关联检验及有效传播范围的区间或上界。组织图像约束空间变化的扩散方向，候选长度尺度经关联与校准两步判别，避免将单个最优点误当作精确识别。\n\n验证依次检查数值求解、六种生成模拟、留出区间覆盖和合成图像的方向性恢复。摘要没有报告真实组织的样本数、基线名称和校准切分细节；肺腺癌案例属于观察数据上的模型估计。",
+        "findings": "模拟范围误差降至0.50—0.75比特，不能转写为微米误差。标称95%短程区间的100%覆盖提示该设置下较保守；180次零假设检验零假阳性并不证明总体假阳性率为零。肺腺癌53.8微米是估计点，摘要主要报告152.2微米上界，不能当作已直接测量的扩散距离。",
+        "limitations": "预印本，仅依据摘要。组织形态推导的扩散张量与实际分子运输可能不同；受体表达关联不直接证实配体作用。尚需独立空间或干预测量验证组织中的范围、方向及模型可辨识性。",
+        "abstractTranslation": "空间细胞间通信通常依据配体—受体表达及欧氏距离推断。然而，分泌配体在复杂组织结构中扩散，其传播方向和范围会随组织改变。此外，找到最佳拟合的空间尺度，并不意味着数据在统计上支持精确的信号范围。作者提出HistoRange，将配准的苏木精—伊红染色（H&E）组织图像用于定义组织区域，并为配体运输建立空间变化的各向异性扩散模型，同时处理这两项限制。作者据其所知，将HistoRange称为首个直接从组织图像重建各向异性运输几何的连续空间通信框架。对每个分泌配体—受体对，模型在一组候选长度尺度上传播配体源。空间关联模型先检验预测的配体暴露是否与受体表达相关，再由校准估计器判定数据支持有界范围区间、仅有上界，还是无法量化范围。运输求解器相较解析解和独立有限体积解的误差小于1%。在六种生成式模拟中，校准估计器把范围误差中位数从1.00—2.38比特降至0.50—0.75比特。留出验证中，标称95%的短距离区间覆盖率为100%，有信息上界的覆盖率为96.8%；180次关联零假设检验没有假阳性。在合成H&E实验中，当组织各向异性含有有效信息时，HistoRange准确恢复方向性运输并改善预测。应用于肺腺癌时，模型给出CXCL12-CXCR4轴有效信号范围53.8微米，95%上界为l<152.2微米。该估计对竞争配体保持稳健，并直接受益于匹配组织图像。"
+      },
+      "relevance": "输入是配准组织图像、配体和受体空间表达，输出空间关联检验及有效传播范围的区间或上界。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 1,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.biorxiv.org/content/10.64898/2026.12.18.775199v1",
+        "originalAbstract": "Spatial cell-cell communication (CCC) is commonly inferred from ligand-receptor expression and Euclidean proximity. However, secreted ligands diffuse through complex tissue architectures that alter the direction and extent of molecular spread. Furthermore, identifying a best-fitting spatial scale does not guarantee that the data statistically support a precise signaling range. Here, we introduce HistoRange, a computational framework that resolves both limitations by integrating registered hematoxylin and eosin (H&E) histology to define the tissue domain and parameterize a spatially varying anisotropic diffusion model for ligand transport. To our knowledge, HistoRange is the first continuum spatial CCC framework to reconstruct anisotropic transport geometry directly from histology. For each secreted ligand-receptor pair, ligand sources are propagated across the tissue over a grid of candidate length scales. A spatial association model first tests whether predicted ligand exposure correlates with receptor expression, after which a calibrated estimator determines whether the data support a bounded range interval, an upper bound, or no quantifiable range. Our transport solver agreed with analytic and independent finite-volume solutions within <1% error. Across six generative simulation models, the calibrated estimator reduced median range error from 1.00-2.38 bits to 0.50-0.75 bits. Held-out validation achieved 100% coverage for nominal 95% short-range intervals and 96.8% coverage for informative upper bounds, with zero false positives across 180 association-null tests. In synthetic H&E experiments, HistoRange accurately recovered directional transport and improved predictive accuracy when tissue anisotropy was informative. Finally, when applied to lung adenocarcinoma, HistoRange identified an effective signaling range of 53.8 {micro}m (95% upper bound l< 152.2 {micro}m) for the CXCL12-CXCR4 axis. This estimate remained robust against competing ligands and benefited directly from matched tissue histology.",
+        "verifiedAt": "2026-12-31T10:04:35.644237+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-12-29",
+            "title": "Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "arxiv:2612.46729",
+      "title": "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
+      "link": "https://arxiv.org/abs/2612.46729v1",
+      "source": "arXiv",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "虚拟细胞与扰动",
+        "多组学与调控"
+      ],
+      "summary": "GHOST将稳态单时点细胞分布的动力学推断表述为具有相等边缘分布的离散最优运输问题，以调控网络的一致性和最小努力约束马尔可夫转移。作者在模拟景观中区分循环与分支，并仅用RNA剪接及降解的符号，在人成纤维细胞前两主成分内恢复周期方向。方法不预设随机微分方程，但依赖稳态和调控先验；摘要未提供定量基线或干预验证，不能视为唯一真实轨迹。",
+      "details": {
+        "methods": "摘要中文翻译：作者从单个时间快照数据推断处于稳态的细胞群体演化动力学，并把它表示为马尔可夫过程的运输计划。基因调控网络提供额外生物学输入；推断运输计划的动力学必须与这些调控关系一致，从而受到约束。结合最小努力原则，作者把这一要求编码为具有相等边缘分布的离散最优运输问题。方法不假设预先指定的随机微分方程模型：底层过程为马尔可夫过程，其转移由运输计划确定。在模拟Waddington景观中，作者利用Hodge分解，区分循环运动和向两个终末细胞命运分支的运动。在人真皮成纤维细胞中，GHOST仅使用RNA剪接和降解的符号作为调控输入，就在前两个主成分中恢复了已知的细胞周期进展方向。\n\n研究解读：解读依据已核验完整摘要，未核查全文。输入是稳态细胞群的单时点分布及调控网络，输出符合调控约束的马尔可夫转移计划。相等边缘分布编码稳态，最小努力选择受约束的运输；该设计不要求事先写定随机微分方程。\n\n模拟景观用于区分循环和分支，真实成纤维细胞以剪接和降解方向的符号作为生物输入，检验前两主成分内的细胞周期方向。摘要未报告细胞数、定量基线和留出评测。",
+        "findings": "作者在模拟中展示Hodge分解对循环与分支的区分，在真实数据中恢复已知周期方向。该结果支持在强结构假设和给定调控方向下解释快照动力学，不等同于从无先验数据唯一恢复真实时间轨迹。",
+        "limitations": "预印本，仅核查官方v1摘要。稳态和马尔可夫假设可能不适用于发育或强扰动过程，调控先验错误会改变运输方向。未报告干预验证或跨供体外部泛化。",
+        "abstractTranslation": "作者从单个时间快照数据推断处于稳态的细胞群体演化动力学，并把它表示为马尔可夫过程的运输计划。基因调控网络提供额外生物学输入；推断运输计划的动力学必须与这些调控关系一致，从而受到约束。结合最小努力原则，作者把这一要求编码为具有相等边缘分布的离散最优运输问题。方法不假设预先指定的随机微分方程模型：底层过程为马尔可夫过程，其转移由运输计划确定。在模拟Waddington景观中，作者利用Hodge分解，区分循环运动和向两个终末细胞命运分支的运动。在人真皮成纤维细胞中，GHOST仅使用RNA剪接和降解的符号作为调控输入，就在前两个主成分中恢复了已知的细胞周期进展方向。"
+      },
+      "relevance": "输入是稳态细胞群的单时点分布及调控网络，输出符合调控约束的马尔可夫转移计划。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 1,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://arxiv.org/abs/2612.46729v1",
+        "originalAbstract": "We infer evolutionary dynamics for cell populations in homeostasis from single time-snapshot data modeled as transport plans of Markov processes. Additional biological input is provided by a gene regulatory network. Consistency with its regulatory relations constrains the dynamics of the inferred transport plan. Combined with the principle of least effort this is encoded in a discrete optimal transport problem with equal marginals. No assumption on a pre-specified SDE model is being made: the underlying process is Markovian with transitions determined by the transport plan. On a simulated Waddington landscape, we use a Hodge decomposition to distinguish cyclic motion from branching towards two terminal cell fates. In human dermal fibroblasts, GHOST recovers the known direction of cell-cycle progression in the first two principal components, using only the signs of RNA splicing and decay as regulatory input.",
+        "verifiedAt": "2026-12-31T10:04:35.676503+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "published": "2026-12-29T14:48:57Z",
+            "updated": "2026-12-29T14:48:57Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.1093/bioinformatics/btag982",
+      "title": "scUSALT: A Unified Structure- and Alignment-Aware Framework for scRNA-seq to scATAC-seq Label Transfer.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43252589/",
+      "source": "Bioinformatics (Oxford, England)",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "多组学与调控",
+        "测序与方法学"
+      ],
+      "summary": "scUSALT面向单细胞RNA参考到单细胞ATAC数据的细胞类型标签迁移，将嵌入正则化、两级锚点对齐、域对抗、ATAC图对比学习和标签引导的RNA嵌入优化结合于共享潜在空间。作者在配对、非配对和跨平台数据上报告与六类基线相当或更好的表现。摘要未提供数据规模、切分及指标数值，需要进一步核查未知类型拒识和供体隔离，才能判断实际迁移边界。",
+      "details": {
+        "methods": "摘要中文翻译：动机：单细胞ATAC测序（scATAC-seq）数据具有极高稀疏性和高维度，准确注释细胞类型长期存在困难。相比之下，单细胞RNA测序的细胞类型注释更成熟，拥有丰富且注释良好的参考图谱。因此，将高质量单细胞RNA参考中的注释迁移至未标注的单细胞ATAC细胞，是实用且有前景的策略。结果：作者提出scUSALT，一个专门面向单细胞RNA到ATAC跨模态标签迁移、同时考虑结构与对齐的统一框架。scUSALT联合整合嵌入正则化、两级跨模态锚点对齐、域对抗对齐、以ATAC细胞为中心的图对比学习，以及参考标签引导的RNA嵌入优化，学习共享潜在空间。在配对、非配对和跨平台数据集上的广泛实验表明，scUSALT相较六种具有代表性的先进基线，取得相当或更好的表现。可用性与实现：源代码见https://github.com/chenxin1232/scUSALT及https://doi.org/10.5281/zenodo.24136541。\n\n研究解读：解读依据已核验完整摘要，未核查全文。输入是带细胞类型标签的RNA参考和未标注ATAC数据，输出目标ATAC细胞的注释。共享潜在空间同时受到跨模态锚点、域对抗和图结构约束，参考标签则用于优化RNA表征。\n\n配对、非配对及跨平台设置分别涉及测量对应关系和技术分布变化。摘要未报告数据集、细胞数、六个基线名称、标签划分和具体评价指标，不能由“跨平台”推断完全未见组织的泛化。",
+        "findings": "作者报告与六种基线相比相当或更好的表现，没有给出数值、任务分项或统计区间。当前证据支持该框架用于跨模态注释，尚不足以判断各约束的独立贡献。",
+        "limitations": "仅依据摘要，未核查全文。未知细胞类型的拒识、参考标签错误、锚点误配及供体泄漏尚未核查；标签迁移不能替代ATAC调控状态的直接解释。",
+        "abstractTranslation": "动机：单细胞ATAC测序（scATAC-seq）数据具有极高稀疏性和高维度，准确注释细胞类型长期存在困难。相比之下，单细胞RNA测序的细胞类型注释更成熟，拥有丰富且注释良好的参考图谱。因此，将高质量单细胞RNA参考中的注释迁移至未标注的单细胞ATAC细胞，是实用且有前景的策略。结果：作者提出scUSALT，一个专门面向单细胞RNA到ATAC跨模态标签迁移、同时考虑结构与对齐的统一框架。scUSALT联合整合嵌入正则化、两级跨模态锚点对齐、域对抗对齐、以ATAC细胞为中心的图对比学习，以及参考标签引导的RNA嵌入优化，学习共享潜在空间。在配对、非配对和跨平台数据集上的广泛实验表明，scUSALT相较六种具有代表性的先进基线，取得相当或更好的表现。可用性与实现：源代码见https://github.com/chenxin1232/scUSALT及https://doi.org/10.5281/zenodo.24136541。"
+      },
+      "relevance": "输入是带细胞类型标签的RNA参考和未标注ATAC数据，输出目标ATAC细胞的注释。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://pubmed.ncbi.nlm.nih.gov/43252589/",
+        "originalAbstract": "<h4>Motivation</h4>Accurate cell-type annotation of single-cell ATAC sequencing (scATAC-seq) data remains a long-standing challenge due to its inherent extreme sparsity and high dimensionality. In contrast, scRNA-seq cell-type annotation is comparatively mature, supported by abundant well-annotated reference atlases. Transferring annotations from these high-quality scRNA-seq references to unlabeled scATAC-seq cells therefore emerges as a highly practical and promising strategy.<h4>Results</h4>We propose scUSALT, a unified structure- and alignment-aware framework tailored explicitly for cross-modal label transfer from scRNA-seq to scATAC-seq. scUSALT learns a shared latent space by jointly integrating embedding regularization, two-level cross-modal anchor alignment, domain-adversarial alignment, ATAC-cell focused graph contrastive learning, and reference-label guided scRNA embeddings optimization. Extensive experiments on paired, unpaired, and cross-platform datasets demonstrate that scUSALT achieves competitive or superior performance compared with six representative state-of-the-art baselines.<h4>Availability and implementation</h4>The source code of scUSALT is available at https://github.com/chenxin1232/scUSALT and https://doi.org/10.5281/zenodo.24136541.",
+        "verifiedAt": "2026-12-31T10:04:35.644224+08:00",
+        "versionHistory": []
+      }
+    },
+    {
+      "id": "10.1093/bioinformatics/btag965",
+      "title": "CellChatESS: efficient signal streaming for CellChat inference.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43251573/",
+      "source": "Bioinformatics (Oxford, England)",
+      "date": "2026-12-28",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "测序与方法学",
+        "多组学与调控"
+      ],
+      "summary": "CellChatESS以R/Rcpp实现CellChat非空间triMean RNA流程的计算优化，在稠密化前筛基因，并结合自适应四分位数、直接自助抽样标签、缓存和剪枝。216次固定版本配对运行的耗时比中位数为27.48，概率最大绝对差仅1.11×10⁻¹⁶，经验p值与汇总计数一致。这是可复核的效率改进，适合大规模通信推断；其证据不涉及通信机制真实性，也未覆盖空间模式。",
+      "details": {
+        "methods": "摘要中文翻译：概要：CellChatESS在R和Rcpp中实现高效信号流，通过在转为稠密矩阵之前选择相互作用涉及的基因、自适应四分位数计算、直接生成自助抽样标签、按需缓存自助抽样的基因—群组汇总以及支持集剪枝，加速CellChat标准的非空间triMean RNA工作流程，同时保留数学公式及完整的概率和p值数组。在216次配对运行中，CellChat 2.2.0.9001相对CellChatESS 0.2.2的推断耗时比中位数为27.48，95%置信区间22.31—38.47；概率的最大绝对差为1.11×10⁻¹⁶，经验p值和汇总计数完全一致。可用性与实现：CellChatESS以GPL-3许可证发布于https://github.com/Blake-Deng/CellChatESS。仓库提供最小示例、评测脚本、输入清单和运行记录。0.2.2版归档于https://doi.org/10.5281/zenodo.24417212。补充信息：补充数据随稿件提供。\n\n研究解读：解读依据已核验完整摘要，未核查全文。该软件保持标准非空间triMean RNA推断的数学定义，以更早筛基因、缓存和剪枝减少计算。输入输出沿用CellChat流程，目标是运行效率和数值等价，而非建立新的信号作用机制。\n\n216次配对运行比较固定版本，配对设计使同一输入的耗时和输出差异可直接对照。摘要未给出硬件、数据规模及各优化的消融结果，不能将耗时比推广至所有CellChat配置。",
+        "findings": "固定版本的216次比较中，耗时比中位数27.48，95%区间22.31—38.47；概率差最大1.11×10⁻¹⁶且经验p值完全相同。该结果支持所评测工作流的加速及数值一致性，不验证通信预测的生物学真实性。",
+        "limitations": "仅核查摘要，未运行代码。结论限于非空间triMean RNA流程及所列版本；空间模式、其他均值函数和未来版本的兼容性未确认。数值等价保留原模型假设及其局限。",
+        "abstractTranslation": "概要：CellChatESS在R和Rcpp中实现高效信号流，通过在转为稠密矩阵之前选择相互作用涉及的基因、自适应四分位数计算、直接生成自助抽样标签、按需缓存自助抽样的基因—群组汇总以及支持集剪枝，加速CellChat标准的非空间triMean RNA工作流程，同时保留数学公式及完整的概率和p值数组。在216次配对运行中，CellChat 2.2.0.9001相对CellChatESS 0.2.2的推断耗时比中位数为27.48，95%置信区间22.31—38.47；概率的最大绝对差为1.11×10⁻¹⁶，经验p值和汇总计数完全一致。可用性与实现：CellChatESS以GPL-3许可证发布于https://github.com/Blake-Deng/CellChatESS。仓库提供最小示例、评测脚本、输入清单和运行记录。0.2.2版归档于https://doi.org/10.5281/zenodo.24417212。补充信息：补充数据随稿件提供。"
+      },
+      "relevance": "该软件保持标准非空间triMean RNA推断的数学定义，以更早筛基因、缓存和剪枝减少计算。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://pubmed.ncbi.nlm.nih.gov/43251573/",
+        "originalAbstract": "<h4>Summary</h4>CellChatESS implements Efficient Signal Streaming in R and Rcpp to accelerate CellChat's standard non-spatial triMean RNA workflow through selecting interaction-referenced genes before densification, adaptive quartile evaluation, direct bootstrap-label generation, cached on-demand bootstrap gene-group summaries and support-set pruning, while preserving the mathematical formulation and full probability and p-value arrays. Across 216 paired runs, the median paired CellChat 2.2.0.9001/CellChatESS 0.2.2 inference running-time ratio was 27.48 (95% confidence interval 22.31-38.47), with a maximum absolute probability difference of 1.11×10-16 and exact agreement in empirical p-values and aggregate counts.<h4>Availability and implementation</h4>CellChatESS is available under the GPL-3 license at https://github.com/Blake-Deng/CellChatESS. The repository provides a minimal example, benchmark scripts, input manifests and recorded results. Version 0.2.2 is archived at https://doi.org/10.5281/zenodo.24417212.<h4>Supplementary information</h4>Supplementary data accompany this manuscript.",
+        "verifiedAt": "2026-12-31T10:04:35.644232+08:00",
+        "versionHistory": []
+      }
+    },
+    {
+      "id": "10.64898/2026.12.18.775142",
+      "title": "Arcane 2.0: Fast single cell gene expression quantification using a two-level gapped k-mer index",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775142v1",
+      "source": "bioRxiv",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "测序与方法学"
+      ],
+      "summary": "Arcane 2.0以两级带间隔k-mer索引加速单细胞RNA测序定量，从原始条形码读段生成细胞×基因计数，支持10x Genomics与Drop-seq等液滴平台。作者报告相较Arcane初版减少内存，并在与Cell Ranger、alevin-fry、kallisto | bustools内存需求相当的条件下运行更快。剪接感知映射扩展至RNA速度流程；摘要未给出加速倍数及定量准确性，需要在相同参考和硬件下复核。",
+      "details": {
+        "methods": "摘要中文翻译：动机：单细胞RNA测序能够并行测量数千个细胞的基因表达谱，使大规模研究细胞分化、异质性和肿瘤进展成为可能。任何下游分析之前，首先要从带条形码的混合原始测序数据生成细胞×基因读数矩阵：从每个测序单元（读段对）的条形码识别细胞来源，从序列识别基因来源，并用唯一分子标识符（UMI）去除重复。随着单细胞RNA测序数据持续指数增长，表达定量算法也需要持续改进，以保持计算需求可承受。结果：作者提出Arcane 2.0，一种无需比对的单细胞表达定量方法，支持10x Genomics、Drop-seq等多种液滴单细胞RNA测序数据格式。Arcane 2.0引入两级带间隔k-mer索引，实现快速k-mer查询，并相较第一版Arcane减少内存占用。与Cell Ranger、alevin-fry和kallisto | bustools的比较表明，Arcane 2.0在内存需求相当的条件下运行更快。此外，该方法支持剪接感知映射，因此可以用于RNA速度分析。\n\n研究解读：解读依据已核验完整摘要，未核查全文。输入是带细胞条形码及UMI的原始读段，输出用于下游分析的细胞×基因计数。两级带间隔k-mer索引承担无需全序列比对的来源识别，剪接感知映射为RNA速度流程提供基础。\n\n比较对象明确为Cell Ranger、alevin-fry和kallisto | bustools；摘要没有报告数据集规模、硬件、耗时或定量准确性指标，不能补写加速倍数。",
+        "findings": "作者报告内存需求相当时运行更快，且相较Arcane第一版降低内存。支持剪接感知映射并不等同于已经验证所有组织的RNA速度准确性；摘要未提供相应下游评测。",
+        "limitations": "预印本，仅核查摘要。未核查低表达基因、同源序列和多重匹配读段的误差，亦未确认不同技术的条形码纠错及UMI策略。需要在一致参考和硬件条件下复现实测效率。",
+        "abstractTranslation": "动机：单细胞RNA测序能够并行测量数千个细胞的基因表达谱，使大规模研究细胞分化、异质性和肿瘤进展成为可能。任何下游分析之前，首先要从带条形码的混合原始测序数据生成细胞×基因读数矩阵：从每个测序单元（读段对）的条形码识别细胞来源，从序列识别基因来源，并用唯一分子标识符（UMI）去除重复。随着单细胞RNA测序数据持续指数增长，表达定量算法也需要持续改进，以保持计算需求可承受。结果：作者提出Arcane 2.0，一种无需比对的单细胞表达定量方法，支持10x Genomics、Drop-seq等多种液滴单细胞RNA测序数据格式。Arcane 2.0引入两级带间隔k-mer索引，实现快速k-mer查询，并相较第一版Arcane减少内存占用。与Cell Ranger、alevin-fry和kallisto | bustools的比较表明，Arcane 2.0在内存需求相当的条件下运行更快。此外，该方法支持剪接感知映射，因此可以用于RNA速度分析。"
+      },
+      "relevance": "输入是带细胞条形码及UMI的原始读段，输出用于下游分析的细胞×基因计数。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.biorxiv.org/content/10.64898/2026.12.18.775142v1",
+        "originalAbstract": "Motivation: Single-cell RNA sequencing (scRNA-seq) allows measuring gene expression profiles of thousands of single cells in parallel. This has, for example, enabled the study of cell differentiation, cell heterogeneity and tumour progression at a large scale. The first step before any downstream analysis is to generate a cells x genes matrix of read counts from the barcoded pooled raw sequencing data: From each sequenced unit (read pair), the cell of origin must be identified from a barcode, and the gene of origin must be identified from the sequence, while unique molecular identifiers (UMIs) allow us to remove duplicates from consideration. As the data from scRNA-seq experiments continue to grow exponentially, algorithms for gene expression quantification must equally continue to improve to keep computational demands feasible. Results: We present Arcane 2.0, an alignment-free method for single cell gene expression quantification that supports data formats of several droplet-based scRNA-seq technologies, such as 10x Genomics or Drop-seq. Arcane 2.0 introduces a two-level gapped k-mer index that enables fast k-mer queries and reduces memory usage compared to the first version of Arcane. In comparison with Cell Ranger, alevin-fry and kallisto | bustools, we show that Arcane 2.0 is faster than existing methods with comparable memory requirements. Additionally, Arcane 2.0 supports splice-aware mapping, thus allowing its use for RNA velocity analysis.",
+        "verifiedAt": "2026-12-31T10:04:35.644240+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-12-29",
+            "title": "Arcane 2.0: Fast single cell gene expression quantification using a two-level gapped k-mer index"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.64898/2026.12.18.775218",
+      "title": "Inferring heterogeneous response dynamics from snapshot data through event-based mechanistic population mapping",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.12.18.775218v1",
+      "source": "bioRxiv",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "虚拟细胞与扰动",
+        "测序与方法学"
+      ],
+      "summary": "该研究用基于事件的机制性群体映射，把单细胞快照、12标记表型轴和已校准细胞周期模型连接，推断药物敏感性与初始状态的分布。在两种药物处理的MCF-10A细胞中，24小时分布Hellinger距离为0.117和0.100，并预测48小时积聚峰。帕博西尼条件下仍循环谱系从24小时推断的13%降至48小时预测的5%。这些是依赖模型的动态推断，不是直接谱系追踪结果。",
+      "details": {
+        "methods": "摘要中文翻译：相同处理下的细胞可能因药物敏感性和初始状态不同而产生不同响应。单细胞快照捕捉到由此形成的表型分布，却只能有限地说明产生这些分布的历史。作者建立一种基于事件的机制性群体映射方法，将预测事件历史与实验表征的参考分布结合，在无需显式建模所有测量变量的情况下，连接个体动力学与群体测量。该方法计入单个细胞及其后代的贡献，从实验数据推断响应属性的分布。作者将其用于经帕博西尼或诺考达唑处理的MCF-10A细胞，使用此前校准的细胞周期模型，以及由12个标记重建的表型轴。联合校准捕捉24小时分布的主要特征，Hellinger距离分别为0.117和0.100，并预测48小时的积聚峰位置。帕博西尼条件下，初始周期相位和敏感性共同影响命运；推断24小时仍在循环的初始谱系占13%，预测48小时降至5%。诺考达唑条件下，初始相位决定细胞是在进入有丝分裂前停滞，还是进入有丝分裂；滞留时长则决定不经分裂退出的时间。合成数据实验表明，在假定模型成立时，该方法可恢复响应分布及分离亚群的均值和比例。因此，通过连接机制预测事件与经验表型分布，该方法可由快照推断个体响应属性，揭示个体差异如何影响细胞命运和群体动力学。\n\n研究解读：解读依据已核验完整摘要，未核查全文。该方法把细胞周期事件模型与12标记表型轴连接，输入快照分布与参考测量，输出潜在个体响应属性和群体演化。通过累计细胞和后代的贡献，避免为每个测量标记建立完整动力学方程。\n\n24小时分布用于联合校准，48小时峰位置是预测检验；合成实验只在所假定模型内检验参数恢复。此工作直接涉及单细胞动态与药物响应，但不是转录组基础模型或未见基因扰动生成。",
+        "findings": "两种药物的24小时Hellinger距离为0.117和0.100；13%与5%分别是24小时推断和48小时预测，不能写成同一实验的实测谱系比例。作者报告峰位置预测，摘要未给出48小时整体分布误差。",
+        "limitations": "预印本，依据摘要且未核查全文。潜在历史可能不唯一，结果依赖既有细胞周期模型及参考分布；两种药物与单一细胞系不足以建立跨细胞系泛化，未报告转录组或Perturb-seq评测。",
+        "abstractTranslation": "相同处理下的细胞可能因药物敏感性和初始状态不同而产生不同响应。单细胞快照捕捉到由此形成的表型分布，却只能有限地说明产生这些分布的历史。作者建立一种基于事件的机制性群体映射方法，将预测事件历史与实验表征的参考分布结合，在无需显式建模所有测量变量的情况下，连接个体动力学与群体测量。该方法计入单个细胞及其后代的贡献，从实验数据推断响应属性的分布。作者将其用于经帕博西尼或诺考达唑处理的MCF-10A细胞，使用此前校准的细胞周期模型，以及由12个标记重建的表型轴。联合校准捕捉24小时分布的主要特征，Hellinger距离分别为0.117和0.100，并预测48小时的积聚峰位置。帕博西尼条件下，初始周期相位和敏感性共同影响命运；推断24小时仍在循环的初始谱系占13%，预测48小时降至5%。诺考达唑条件下，初始相位决定细胞是在进入有丝分裂前停滞，还是进入有丝分裂；滞留时长则决定不经分裂退出的时间。合成数据实验表明，在假定模型成立时，该方法可恢复响应分布及分离亚群的均值和比例。因此，通过连接机制预测事件与经验表型分布，该方法可由快照推断个体响应属性，揭示个体差异如何影响细胞命运和群体动力学。"
+      },
+      "relevance": "该方法把细胞周期事件模型与12标记表型轴连接，输入快照分布与参考测量，输出潜在个体响应属性和群体演化。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.biorxiv.org/content/10.64898/2026.12.18.775218v1",
+        "originalAbstract": "Cells exposed to the same treatment can respond differently depending on their drug sensitivity and initial state. Single-cell snapshots capture the resulting phenotypic distributions but provide limited information about the histories that generated them. We developed an event-based mechanistic population mapping approach that combines predicted event histories with experimentally characterized reference distributions to relate individual dynamics to population measurements without explicitly modeling every measured variable. By accounting for the contributions of individual cells and their descendants, the approach infers distributions of response properties from experimental data. We applied it to MCF-10A cells treated with palbociclib or nocodazole, using a previously calibrated cell-cycle model and a phenotypic axis reconstructed from 12 markers. Joint calibration captured the main features of the 24 h distributions (Hellinger distances 0.117 and 0.100) and predicted the location of the accumulation peaks at 48 h. Under palbociclib, initial phase and sensitivity jointly shaped cell fate; 13% of starting lineages were inferred to remain cycling at 24 h, decreasing to a predicted 5% at 48 h. Under nocodazole, initial phase determined whether cells arrested before mitosis or entered mitosis, while retention duration governed the timing of exit without division. Synthetic data experiments demonstrated recovery of response distributions and the means and proportions of separated subpopulations under the assumed model. Thus, by linking mechanistically predicted events to empirical phenotypic distributions, the approach enables inference of individual response properties from snapshot data, revealing how individual variability shapes cellular fates and population dynamics.",
+        "verifiedAt": "2026-12-31T10:04:35.644243+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-12-29",
+            "title": "Inferring heterogeneous response dynamics from snapshot data through event-based mechanistic population mapping"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.64898/2026.11.06.764689",
+      "title": "SPACE-Tag enables high-throughput spatial chromatin profiling and reveals region-specific epigenomic remodeling in the aging brain",
+      "link": "https://www.biorxiv.org/content/10.64898/2026.11.06.764689v2",
+      "source": "bioRxiv",
+      "date": "2026-12-04",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "空间与时空组学",
+        "多组学与调控",
+        "测序与方法学"
+      ],
+      "summary": "SPACE-Tag利用T7线性扩增，将组蛋白修饰相关DNA转为可由空间转录组阵列捕获的RNA，扩展空间表观基因组测量。作者在小鼠脑解析活跃和抑制性染色质，构建五种修饰与连续切片表达配对的衰老图谱，观察到同皮层的表达—修饰耦合比纤维束更密切。本轮历史补检采用官方12月4日v2，而非索引首次日期；跨切片配对不代表同细胞多模态测量。",
+      "details": {
+        "methods": "摘要中文翻译：空间转录组正以日益精细的分辨率绘制完整组织中的基因表达，但绘制表达时空变化背后的组蛋白修饰仍更困难。作者开发SPACE-Tag，一种空间CUT&Tag方法，通过基于T7的线性扩增，将与目标组蛋白标记相关的DNA片段转换为带多聚腺苷酸尾的RNA，以便在空间转录组阵列上捕获。在小鼠脑中，SPACE-Tag解析了活跃与抑制性染色质的区域模式，生成的组蛋白标记富集谱与整体及单细胞参考数据高度一致。单细胞H3K27ac谱区分了同皮层中的谷氨酸能和GABA能神经元，并恢复预期的跨脑区细胞类型分布。规模化应用后，SPACE-Tag生成衰老小鼠脑多模态图谱，将五种组蛋白修饰图与连续组织切片的基因表达谱配对。在纤维束中，广泛的年龄相关转录下调与局部染色质重塑对应有限；而同皮层中表达和组蛋白标记的变化耦合更密切。例如，突触功能相关基因上调，其附近调控区域随年龄增加H3K4me1，并优先与超级增强子重叠。作者据此将SPACE-Tag提出为可适配的空间表观基因组框架，支持跨生物条件和空间分辨率的多模态整合分析。\n\n研究解读：解读依据已核验完整摘要，未核查全文。历史检索发现后，官方API显示两个版本，本条采用12月4日v2题名与完整摘要。方法将目标组蛋白修饰富集DNA转换为可在空间阵列捕获的RNA，输出带空间位置的修饰分布。\n\n衰老图谱配对五种修饰及连续切片表达；“连续切片配对”不等于同一细胞同时测量六种模态。单细胞H3K27ac分类与区域富集参考用于验证，但摘要未报告鼠数、切片数、空间分辨率及定量一致性。",
+        "findings": "作者报告皮层内细胞类型分离，以及同皮层与纤维束不同的表达—染色质耦合。H3K4me1增益邻近突触基因上调且与超级增强子重叠，属于相关性，尚不建立增强子对基因变化的因果关系。",
+        "limitations": "预印本，仅核查官方v2摘要。连续切片存在配准和细胞组成差异；未确认各标记灵敏度、抗体特异性及老龄批次。索引首次日期11月7日与最新v2日期12月4日已区分。",
+        "abstractTranslation": "空间转录组正以日益精细的分辨率绘制完整组织中的基因表达，但绘制表达时空变化背后的组蛋白修饰仍更困难。作者开发SPACE-Tag，一种空间CUT&Tag方法，通过基于T7的线性扩增，将与目标组蛋白标记相关的DNA片段转换为带多聚腺苷酸尾的RNA，以便在空间转录组阵列上捕获。在小鼠脑中，SPACE-Tag解析了活跃与抑制性染色质的区域模式，生成的组蛋白标记富集谱与整体及单细胞参考数据高度一致。单细胞H3K27ac谱区分了同皮层中的谷氨酸能和GABA能神经元，并恢复预期的跨脑区细胞类型分布。规模化应用后，SPACE-Tag生成衰老小鼠脑多模态图谱，将五种组蛋白修饰图与连续组织切片的基因表达谱配对。在纤维束中，广泛的年龄相关转录下调与局部染色质重塑对应有限；而同皮层中表达和组蛋白标记的变化耦合更密切。例如，突触功能相关基因上调，其附近调控区域随年龄增加H3K4me1，并优先与超级增强子重叠。作者据此将SPACE-Tag提出为可适配的空间表观基因组框架，支持跨生物条件和空间分辨率的多模态整合分析。"
+      },
+      "relevance": "历史检索发现后，官方API显示两个版本，本条采用12月4日v2题名与完整摘要。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.biorxiv.org/content/10.64898/2026.11.06.764689v2",
+        "originalAbstract": "Spatial transcriptomics maps gene expression in intact tissues at increasingly fine resolution, but mapping the histone modifications that underlie spatiotemporal changes in gene expression remains more difficult. Here we developed SPACE-Tag, a spatial CUT&Tag method that uses T7-based linear amplification to convert DNA fragments associated with a targeted histone mark into polyadenylated RNA for capture on spatial transcriptomics arrays. In the mouse brain, SPACE-Tag resolved regional patterns of active and repressive chromatin and generated histone-mark enrichment profiles that agreed closely with bulk and single-cell reference data. Single-cell H3K27ac profiles distinguished glutamatergic and GABAergic neurons within the isocortex and recovered expected cell-type distributions across brain regions. Applied at scale, SPACE-Tag yielded a multimodal atlas of the aging mouse brain that pairs maps of five histone modifications with gene expression profiles from consecutive tissue sections. In fiber tracts, widespread age-associated transcriptional downregulation showed limited correspondence with local chromatin remodelling, whereas in the isocortex, changes in gene expression and histone marks were more closely coupled. This coupling was exemplified by the upregulation of genes involved in synaptic function near regulatory regions that gained H3K4me1 with age and preferentially overlapped super-enhancers. These results establish SPACE-Tag as an adaptable framework for spatial epigenomics, enabling integrated multimodal analyses across biological conditions and spatial resolutions.",
+        "verifiedAt": "2026-12-31T10:04:35.644246+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-11-07",
+            "title": "SPACE-Tag Enables High-Throughput Spatial Chromatin Profiling With CUT&Tag"
+          },
+          {
+            "version": "2",
+            "date": "2026-12-04",
+            "title": "SPACE-Tag enables high-throughput spatial chromatin profiling and reveals region-specific epigenomic remodeling in the aging brain"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10.1016/j.ygeno.2026.111339",
+      "title": "DECODER-SC: A single-cell algorithm for quantifying transcription factor-target regulatory discordance.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42998717/",
+      "source": "Genomics",
+      "date": "2026-11-07",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "多组学与调控",
+        "测序与方法学"
+      ],
+      "summary": "DECODER-SC利用DoRothEA激活/抑制方向、加权评分和置换检验，量化转录因子活性与靶基因表达之间的不一致，输出TF、作用边和细胞层面的指标。作者与AUCell、VIPER及相关性基线比较，并在Perturb-seq实验单元间报告IRF1效应0.0643、校正p值0.0235。留靶基因和替代活性推断检验稳健性，同时将细胞层面通路关联限定为探索性，适合调控网络的外部审计。",
+      "details": {
+        "methods": "摘要中文翻译：现有转录因子（TF）活性推断方法量化调控潜力，却不评估推断活性是否与下游靶基因表达一致。作者提出DECODER-SC，从单细胞RNA测序数据量化TF—靶基因调控不一致。该算法结合DoRothEA的激活与抑制注释、方向敏感调控逻辑、加权不一致评分及置换统计推断，计算TF、相互作用和细胞三个层面的不一致指标。与AUCell、VIPER及TF—靶基因相关性基线的比较表明，不一致谱捕捉到无法由活性大小或简单表达共变解释的调控结构。消融分析支持区分激活与抑制的建模对检测的贡献；稳健性分析表明，多个阈值设置下TF排序高度稳定。正交Perturb-seq验证在实验单元间显示可重复的IRF1不一致信号，效应量0.0643，95%置信区间0.0441—0.0845，Benjamini–Hochberg校正p值0.0235。逐次留出一个靶基因及基于VIPER的敏感性分析，分别达到97.76%和73.42%分类一致性，支持分类对靶基因层面循环性及不同TF活性推断的稳健性。考虑重复的样本层面分析进一步表明，细胞层面的增殖及通路关联属于探索性，而非统计独立证据。在多个单细胞数据集中的应用识别到与恶性进展、应激适应转录程序及过渡状态有关的重复出现的不一致模式。DECODER-SC使异质细胞群中的TF—靶基因不一致得到系统量化，扩展了当前单细胞调控分析。\n\n研究解读：解读依据已核验完整摘要，未核查全文。该算法以表达和带方向的调控先验为输入，输出三级不一致分数与置换推断，而非仅输出TF活性。激活与抑制注释让“高活性而靶基因不按方向响应”等情形能够被单独评价。\n\n比较对象为AUCell、VIPER及简单相关性，Perturb-seq提供正交验证。留一靶基因分析检验循环性，重复感知的样本分析检验细胞伪重复；摘要未报告各数据集规模及训练测试切分，不能推断跨组织独立泛化。",
+        "findings": "IRF1效应量0.0643及校正p值0.0235支持该实验设置下重复出现的不一致信号，未注明指标单位，不宜解释为6.43个百分点。97.76%和73.42%是两种敏感性分析的分类一致率。细胞层面通路关联被明确限定为探索性。",
+        "limitations": "仅依据摘要，未核查全文。调控先验不完整、TF活性估计误差和时间滞后均可能影响不一致分数；观测不一致不能自动确认为调控失效或直接因果作用。",
+        "abstractTranslation": "现有转录因子（TF）活性推断方法量化调控潜力，却不评估推断活性是否与下游靶基因表达一致。作者提出DECODER-SC，从单细胞RNA测序数据量化TF—靶基因调控不一致。该算法结合DoRothEA的激活与抑制注释、方向敏感调控逻辑、加权不一致评分及置换统计推断，计算TF、相互作用和细胞三个层面的不一致指标。与AUCell、VIPER及TF—靶基因相关性基线的比较表明，不一致谱捕捉到无法由活性大小或简单表达共变解释的调控结构。消融分析支持区分激活与抑制的建模对检测的贡献；稳健性分析表明，多个阈值设置下TF排序高度稳定。正交Perturb-seq验证在实验单元间显示可重复的IRF1不一致信号，效应量0.0643，95%置信区间0.0441—0.0845，Benjamini–Hochberg校正p值0.0235。逐次留出一个靶基因及基于VIPER的敏感性分析，分别达到97.76%和73.42%分类一致性，支持分类对靶基因层面循环性及不同TF活性推断的稳健性。考虑重复的样本层面分析进一步表明，细胞层面的增殖及通路关联属于探索性，而非统计独立证据。在多个单细胞数据集中的应用识别到与恶性进展、应激适应转录程序及过渡状态有关的重复出现的不一致模式。DECODER-SC使异质细胞群中的TF—靶基因不一致得到系统量化，扩展了当前单细胞调控分析。"
+      },
+      "relevance": "该算法以表达和带方向的调控先验为输入，输出三级不一致分数与置换推断，而非仅输出TF活性。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://pubmed.ncbi.nlm.nih.gov/42998717/",
+        "originalAbstract": "Existing transcription factor (TF) activity inference methods quantify regulatory potential but do not evaluate whether inferred TF activity is concordant with downstream target-gene expression. To address this limitation, we present DECODER-SC, a single-cell algorithm that quantifies TF-target regulatory discordance from single-cell RNA-sequencing data. DECODER-SC integrates direction-aware regulatory logic using DoRothEA activation and repression annotations, weighted discordance scoring, and permutation-based statistical inference to compute TF-level, interaction-level, and cell-level discordance metrics. Benchmarking against AUCell, VIPER, and TF-target correlation baseline demonstrated that discordance profiles capture regulatory structure not explained by activity magnitude or simple expression co-variation. Ablation analysis supported the contribution of activator/repressor-aware modeling to discordance detection, while robustness analyses demonstrated highly stable TF rankings across multiple threshold settings. Orthogonal Perturb-seq validation demonstrated a reproducible IRF1 discordance signal across experimental units (effect = 0.0643, 95% CI = 0.0441-0.0845, BH-adjusted P = 0.0235). Leave-one-target-out and VIPER-based sensitivity analyses confirmed that discordance classifications are robust to target-level circularity and alternative TF-activity inference (97.76% and 73.42% agreement, respectively). Replicate-aware sample-level analysis further showed that cell-level proliferation and pathway associations were exploratory rather than statistically independent. Application of DECODER-SC across multiple single-cell transcriptomic datasets identified recurrent regulatory discordance patterns associated with malignant progression, stress-adaptive transcriptional programs, and transitional cellular states. DECODER-SC expands current single-cell regulatory analysis by enabling systematic quantification of TF-target discordance across heterogeneous cellular populations.",
+        "verifiedAt": "2026-12-31T10:04:35.644250+08:00",
+        "versionHistory": []
+      }
+    },
+    {
+      "id": "10.1371/journal.pcbi.1015026",
+      "title": "SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43257819/",
+      "source": "PLoS computational biology",
+      "date": "2026-12-30",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "空间与时空组学",
+        "测序与方法学"
+      ],
+      "summary": "SPIC利用共享非线性流形对齐解离单细胞RNA与空间转录组参考，再由神经网络从低维嵌入预测细胞坐标。作者以黎曼几何和代数拓扑约束跨模态结构，在模拟与真实数据中报告较好的重建准确性和稳健性。论文于12月30日正式发表，由PubMed原始记录核验。摘要未给出基线、数值与切分，推断坐标仍需区分参考一致性与真实定位，尤其应检查切片和区域泄漏。",
+      "details": {
+        "methods": "摘要中文翻译：单细胞RNA测序在单细胞层面捕捉转录差异，使细胞异质性得到高分辨率解析，并支持系统识别不同细胞类型、状态及过渡表型。然而，组织解离会破坏空间背景，使细胞组织方式及微环境结构无法得到分析。新兴空间转录组技术引入位置信息，但许多平台仍需要在基因通量和空间分辨率之间权衡。这些限制促使研究者把解离后的单细胞RNA数据与空间转录组参考整合，以推断单细胞空间坐标。通过两类数据整合重建细胞空间组织，仍是重要的计算难题。作者提出SPIC，一种用于恢复单细胞RNA数据空间背景的深度学习框架。SPIC利用黎曼几何与代数拓扑构建共享非线性流形，整合单细胞RNA与空间数据；随后由位置预测神经网络从学到的低维嵌入直接推断精细空间坐标。模拟与真实数据的系统评测表明，SPIC在重建准确性及稳健性方面优于先进方法。作者特别指出，SPIC有效保留复杂的跨模态几何结构，支持可靠恢复组织结构及解析具有空间组织的细胞状态。\n\n研究解读：解读依据已核验完整摘要，未核查全文。输入是解离RNA数据和空间参考，输出细胞位置。共享非线性流形首先对齐两个模态的几何关系，再由神经网络将低维表示映射至坐标；空间参考为解离细胞提供位置约束。\n\n模拟及真实数据用于评测，但摘要未给出组织、细胞数、基线名称、坐标误差或训练测试切分。尤其需要核查坐标监督是否按切片、供体或区域留出。",
+        "findings": "作者报告重建准确性与稳健性优于先进方法，并保留跨模态复杂几何结构；摘要无数值，不能写加速或误差降低幅度。推断坐标是与空间参考一致的重建，不是原解离细胞真实坐标的直接观测。",
+        "limitations": "仅依据PubMed完整摘要，未核查全文。参考缺失的细胞状态、重复组织结构及非唯一匹配可能限制坐标可辨识性；需确认外部样本验证及空间标签泄漏。",
+        "abstractTranslation": "单细胞RNA测序在单细胞层面捕捉转录差异，使细胞异质性得到高分辨率解析，并支持系统识别不同细胞类型、状态及过渡表型。然而，组织解离会破坏空间背景，使细胞组织方式及微环境结构无法得到分析。新兴空间转录组技术引入位置信息，但许多平台仍需要在基因通量和空间分辨率之间权衡。这些限制促使研究者把解离后的单细胞RNA数据与空间转录组参考整合，以推断单细胞空间坐标。通过两类数据整合重建细胞空间组织，仍是重要的计算难题。作者提出SPIC，一种用于恢复单细胞RNA数据空间背景的深度学习框架。SPIC利用黎曼几何与代数拓扑构建共享非线性流形，整合单细胞RNA与空间数据；随后由位置预测神经网络从学到的低维嵌入直接推断精细空间坐标。模拟与真实数据的系统评测表明，SPIC在重建准确性及稳健性方面优于先进方法。作者特别指出，SPIC有效保留复杂的跨模态几何结构，支持可靠恢复组织结构及解析具有空间组织的细胞状态。"
+      },
+      "relevance": "输入是解离RNA数据和空间参考，输出细胞位置。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 2,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://pubmed.ncbi.nlm.nih.gov/43257819/",
+        "originalAbstract": "Single-cell RNA sequencing (scRNA-seq) enables high-resolution dissection of cellular heterogeneity by capturing transcriptomic variation at the level of individual cells, facilitating the systematic identification of diverse cell types, states, and transitional phenotypes. However, tissue dissociation inherently disrupts spatial context, making it impossible to analyze cellular organization and microenvironment structure. Emerging spatial transcriptomics (ST) technologies introduce positional information, yet many platforms still face practical trade-offs between gene throughput and spatial resolution. These limitations motivate computational strategies that integrate dissociated scRNA-seq data with ST references to infer spatial coordinates for individual cells. Reconstructing cellular spatial organization from dissociated scRNA-seq data via integration with ST data remains a critical computational challenge. Here, we present SPIC, a deep learning framework designed to recover spatial context of single cells within scRNA-seq datasets. SPIC leverages Riemannian geometry and algebraic topology to construct a shared nonlinear manifold for integrating scRNA-seq and ST data, followed by a position prediction neural network that directly infers precise spatial coordinates from the learned low-dimensional embeddings. Systematic benchmarking across simulated and real-world datasets indicates that SPIC outperforms state-of-the-art methods in reconstruction accuracy and robustness. Notably, SPIC effectively preserves complex cross-modal geometric structures, enabling the reliable recovery of tissue architecture and the deciphering of spatially organized cellular states.",
+        "verifiedAt": "2026-12-31T10:04:35.676400+08:00",
+        "versionHistory": []
+      }
+    },
+    {
+      "id": "10.1016/j.devcel.2026.12.004",
+      "title": "A spatial multi-omic atlas of interspecies pregnancy reveals species-specific implementation of conserved maternal programs.",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43254021/",
+      "source": "Developmental cell",
+      "date": "2026-12-29",
+      "updateType": "新增",
+      "evidence": "同行评审",
+      "categories": [
+        "细胞图谱与数据底座",
+        "空间与时空组学",
+        "多组学与调控"
+      ],
+      "summary": "该空间多组学资源比较小鼠和大鼠着床后早期蜕膜，发现空间组织、主要谱系与基序家族活性构成共同母体框架，而同源基因表达、转录因子及通信方式存在物种差异。双向种间妊娠作为体内扰动后，蜕膜仍保留多项典型特征，为跨物种状态对齐与扰动背景提供参考。摘要未报告样本数、平台和定量效应，不能将共同空间框架理解为调控机制完全相同。",
+      "details": {
+        "methods": "摘要中文翻译：哺乳动物中控制着床和蜕膜化的核心母体程序广泛保守，但这些程序如何在不同物种中差异化执行仍不清楚。作者对小鼠与大鼠着床后早期蜕膜发育进行整合基因组分析，发现由共同空间组织、主要细胞谱系及基序家族活性定义的保守母体框架。在该框架内，作者识别出物种特异的执行方式，包括直系同源基因表达模式、转录因子使用以及共同信号通路内配体—受体相互作用的差异。作者利用双向鼠—大鼠种间妊娠作为体内扰动，进一步表明，尽管胚胎物种不匹配，蜕膜仍保留许多典型蜕膜化特征。借助这一保留的框架，作者刻画了保守母体程序跨物种的稳健性及其限度。上述发现为理解早孕中保守母体框架如何被维持、重塑及差异化执行提供了跨物种基因组框架。\n\n研究解读：解读依据已核验完整摘要，未核查全文。资源以小鼠和大鼠的空间组织、细胞谱系及基序家族活性建立共同参照，再比较同源基因、转录因子及通信差异。双向种间妊娠提供真实体内扰动，能够检验母体程序在物种失配下的保留。\n\n摘要未列具体组学平台、样本和细胞数量、妊娠时间点及统计设计。其与模型研究的联系在于跨物种空间参照和扰动背景，而不是提出新的基础模型。",
+        "findings": "作者报告共同框架与物种特异执行并存，种间妊娠后仍保留多项蜕膜化特征。该结果提示跨物种表征不能将同源基因的一致性等同于调控实现一致；摘要没有量化各程序保留比例。",
+        "limitations": "仅依据摘要，未核查全文。结论限于小鼠、大鼠及着床后早期；推断的配体受体关系不一定经过逐对功能实验，不能推广为所有哺乳动物均可维持种间妊娠。",
+        "abstractTranslation": "哺乳动物中控制着床和蜕膜化的核心母体程序广泛保守，但这些程序如何在不同物种中差异化执行仍不清楚。作者对小鼠与大鼠着床后早期蜕膜发育进行整合基因组分析，发现由共同空间组织、主要细胞谱系及基序家族活性定义的保守母体框架。在该框架内，作者识别出物种特异的执行方式，包括直系同源基因表达模式、转录因子使用以及共同信号通路内配体—受体相互作用的差异。作者利用双向鼠—大鼠种间妊娠作为体内扰动，进一步表明，尽管胚胎物种不匹配，蜕膜仍保留许多典型蜕膜化特征。借助这一保留的框架，作者刻画了保守母体程序跨物种的稳健性及其限度。上述发现为理解早孕中保守母体框架如何被维持、重塑及差异化执行提供了跨物种基因组框架。"
+      },
+      "relevance": "资源以小鼠和大鼠的空间组织、细胞谱系及基序家族活性建立共同参照，再比较同源基因、转录因子及通信差异。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 3,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://pubmed.ncbi.nlm.nih.gov/43254021/",
+        "originalAbstract": "Although core maternal programs governing implantation and decidualization are broadly conserved across mammals, how these programs are differentially implemented across species remains poorly understood. Here, we present an integrated genomic analysis of early post-implantation decidual development in mouse and rat, revealing a conserved maternal scaffold defined by shared spatial organization, major cell lineages, and motif-family activity. Within this framework, we uncover species-specific implementations, including differences in ortholog expression patterns, transcription factor deployment, and ligand-receptor interactions within shared signaling pathways. Using reciprocal mouse-rat interspecies pregnancies as an in vivo perturbation, we further show that the deciduae retain many canonical features of decidualization despite embryo species mismatch. Leveraging this preserved scaffold, we delineate the robustness and limits of conserved maternal programs across species. Together, these findings establish a cross-species genomic framework for understanding how a conserved maternal scaffold is maintained, reshaped, and differentially executed during early pregnancy.",
+        "verifiedAt": "2026-12-31T10:04:35.644255+08:00",
+        "versionHistory": []
+      }
+    },
+    {
+      "id": "10.64898/2026.12.27.26371534",
+      "title": "Single-cell and spatial profiling links kidney function genes to tubule identity in human kidney disease",
+      "link": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371534v1",
+      "source": "medRxiv",
+      "date": "2026-12-28",
+      "updateType": "新增",
+      "evidence": "预印本",
+      "categories": [
+        "细胞图谱与数据底座",
+        "空间与时空组学",
+        "多组学与调控"
+      ],
+      "summary": "该研究整合139万个细胞核与8924条近端小管的空间表达，在个体内比较损伤与参考状态。修复失败时51%的遗传性肾小管病基因至少下降两倍，194/195名参与者的适应性近端小管eGFR相关表达分数低于参考；空间变异的74%发生于肾脏内部。资源表明疾病表达变化需结合管段身份和局部状态解释，为细胞状态建模提供参照，但不建立身份丧失与肾功能下降的因果关系。",
+      "details": {
+        "methods": "摘要中文翻译：遗传变异通过肾小管中表达的基因影响肾功能，但损伤对这些基因的影响尚不明确。作者在139万个细胞核中，于同一个体内比较受损与参考肾小管细胞核。损伤使近端小管与髓袢升支粗段更相似，并降低其标记基因表达。在修复失败状态下，导致遗传性肾小管病的基因中有51%表达至少下降两倍，主要表现为管段身份普遍丧失的一部分。195名参与者中，有194人在适应性近端小管细胞核中的估算肾小球滤过率（eGFR）相关基因表达分数，低于参考近端小管。在8924条近端小管的空间转录组中，这些基因的表达与形态完整性相关，其中74%的表达变异发生于肾脏内部。因此，肾功能基因表达是在失去身份的个别肾小管中下降，而非在整个肾脏均匀下降。本研究整合单细胞、遗传与空间数据，将肾功能基因表达与肾小管身份联系起来，既覆盖细胞间，也覆盖单条肾小管间的差异。\n\n研究解读：解读依据已核验完整摘要，未核查全文。该资源在同一个体内对比损伤与参考核，结合8924条近端小管的空间表达和形态，检验基因表达下降是否集中于特定管段和状态。139万个核是分析总规模，不能当作模型训练集；195名参与者对应所报告表达分数比较。\n\n对细胞模型而言，该设计提醒需要同时保留管段身份、损伤状态和个体层级。摘要未报告平台、核的筛选、样本间切分或独立队列；它是关联资源分析而非扰动预测模型。",
+        "findings": "修复失败状态中51%的遗传性肾小管病基因至少下降两倍；194/195是参与者层面的方向一致性。74%的空间表达变异发生于肾脏内部，不可解释为疾病风险的74%由局部环境造成。",
+        "limitations": "预印本，仅依据官方v1摘要。损伤、身份丧失及功能基因下降之间仍为关联；未确认纵向因果顺序和空间管段的个体独立性，不能直接推出恢复表达即可改善肾功能。",
+        "abstractTranslation": "遗传变异通过肾小管中表达的基因影响肾功能，但损伤对这些基因的影响尚不明确。作者在139万个细胞核中，于同一个体内比较受损与参考肾小管细胞核。损伤使近端小管与髓袢升支粗段更相似，并降低其标记基因表达。在修复失败状态下，导致遗传性肾小管病的基因中有51%表达至少下降两倍，主要表现为管段身份普遍丧失的一部分。195名参与者中，有194人在适应性近端小管细胞核中的估算肾小球滤过率（eGFR）相关基因表达分数，低于参考近端小管。在8924条近端小管的空间转录组中，这些基因的表达与形态完整性相关，其中74%的表达变异发生于肾脏内部。因此，肾功能基因表达是在失去身份的个别肾小管中下降，而非在整个肾脏均匀下降。本研究整合单细胞、遗传与空间数据，将肾功能基因表达与肾小管身份联系起来，既覆盖细胞间，也覆盖单条肾小管间的差异。"
+      },
+      "relevance": "该资源在同一个体内对比损伤与参考核，结合8924条近端小管的空间表达和形态，检验基因表达下降是否集中于特定管段和状态。",
+      "followUp": "核查全文中的数据划分、独立重复和实现细节，并追踪后续版本。",
+      "priority": 3,
+      "enrichment": {
+        "status": "complete",
+        "abstractSource": "https://www.medrxiv.org/content/10.64898/2026.12.27.26371534v1",
+        "originalAbstract": "Genetic variants influence kidney function through genes expressed in renal tubules, but the effect of injury on these genes is unclear. Here, injured and reference tubule nuclei were compared within individuals across 1.39 million nuclei. Injury increased the similarity of the proximal tubule and thick ascending limb and reduced the expression of their marker genes. In failed repair, 51% of genes that cause inherited tubulopathies were downregulated at least twofold, mainly as part of a general loss of segment identity. Expression scores of genes associated with estimated glomerular filtration rate (eGFR) were lower in adaptive than in reference proximal tubule nuclei in 194 of 195 participants. In spatial transcriptomics of 8,924 proximal tubules, expression of these genes correlated with morphological intactness, and 74% of its variation occurred within kidneys. Thus, expression of kidney function genes declines in individual tubules that lose their identity, not uniformly across the kidney. By integrating single-cell, genetic and spatial data, this study links expression of kidney function genes to tubule identity, both across cells and across individual tubules.",
+        "verifiedAt": "2026-12-31T10:04:35.676529+08:00",
+        "versionHistory": [
+          {
+            "version": "1",
+            "date": "2026-12-28",
+            "title": "Single-cell and spatial profiling links kidney function genes to tubule identity in human kidney disease"
+          }
+        ]
+      }
     }
   ],
   "backfillAudit": {
